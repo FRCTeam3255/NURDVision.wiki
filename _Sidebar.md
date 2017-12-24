@@ -1,9 +1,18 @@
-**[Jetson Setup](https://github.com/FRCTeam3255/NURDVision/wiki/NVIDIA-Jetson-Setup)**
+### Pages:
+**[About NURDVision](https://github.com/FRCTeam3255/NURDVision/wiki/)**
 
-**[Jetson Install](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)**
+**[NVIDIA Jetson Setup](https://github.com/FRCTeam3255/NURDVision/wiki/NVIDIA-Jetson-Setup)**
+
+**[Jetson Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)**
  
-**[PC Install](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-PC)**
+**[PC Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-PC)**
 
-**[Notes and Info](https://github.com/FRCTeam3255/NURDVision/wiki/Notes-and-Info)**
+**[Additional Notes and Info](https://github.com/FRCTeam3255/NURDVision/wiki/Notes-and-Info)**
 
 **[FRC Robot Implementation](https://github.com/FRCTeam3255/NURDVisionRobot)**
+
+
+### Program Authors:
+**Mike Smith** - Student
+
+[**Tayler Uva** - Mentor](https://github.com/TaylerUva)

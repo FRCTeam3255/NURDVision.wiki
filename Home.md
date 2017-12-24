@@ -9,7 +9,7 @@
 
 **This code was primarily developed for use on a [NVIDIA Jetson TK1](http://www.nvidia.com/object/tegra-k1-processor.html) connected over a network to a [FIRST Robotics Competition](https://www.firstinspires.org/robotics/frc) Robot.**
 
-Using the [OpenCV Libraries](https://github.com/opencv/opencv), NURDVision takes the stream of a camera and filters the image to display two targets match the parameters set in the user config file. Bounding boxes are then drawn over the image enabling the program to track and process the targets' position, angle, and amount of offset from center.
+Using the [OpenCV Libraries](https://github.com/opencv/opencv), NURDVision takes the stream of a camera and processes the image to find two targets that match the parameters set in the config.h file. Bounding boxes are then drawn over the image enabling the program to track and process the targets' position, angle, and amount of offset from center.
 
 NURDVision uses [WPI Utility](https://github.com/wpilibsuite/wpiutil) and the [WPI NetworkTables Protocol](https://github.com/wpilibsuite/ntcore) to make found targets' position, angle, and offset viewable over a network in the form of a NetworkTable that can be read by any device using the NetworkTable protocol.
 

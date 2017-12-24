@@ -3,8 +3,6 @@
 For any questions contact Mike at the SuperNURDs by leaving an issue report on our GitHub.
 
 ### Important notes:
-- You can modify how the program runs (i.e. teamNumber, streamResolution, Target Filters, etc.) by editing the config.h file.
-
 - The Jetson TK1 requires **ARM-HF** libraries, therefore those are the libraries installed with the install script. For 64-bit Linux machines the install-pc script is to be used instead.
 
 - We found that NetworkTables of an FRC Robot are hosted on the ip: 10.te.am.43 port 1735
@@ -12,6 +10,8 @@ For any questions contact Mike at the SuperNURDs by leaving an issue report on o
 - To disabled auto exposure on **Microsoft Live Cam** on a Linux device, run this command (included in runscript.sh) which sets exposures as dark as possible: `v4l2-ctl -c exposure_auto=0 -c exposure_absolute=01` 
 
 ### Installation Details:
+- You can modify how the program runs (i.e. teamNumber, streamResolution, Target Filters, etc.) by editing the config.h file.
+
 - To make NURDVision communicate with a roboRIO other than FRC Team 3255's, edit config.h with either SSH or FTP and change `const int teamNumber = YOUR_TEAM_NUMBER;`
 
 - Our install script sets NURDVision to run at startup and **disables desktop GUI** running on the jetson, which slows down vision processing speed if not disabled.

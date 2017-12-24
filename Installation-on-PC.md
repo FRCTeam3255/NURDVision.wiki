@@ -14,4 +14,4 @@ __Step 2__: once complete you can now download the latest code, compile and run 
 
 _Jetson NURDVision installation complete!_
 
-You can modify how the program runs (i.e. teamNumber, streamResolution, Target Filters, etc.) by editing the config.h file.
+**You can modify how the program runs (i.e. teamNumber, streamResolution, Target Filters, etc.) by editing the config.h file.**

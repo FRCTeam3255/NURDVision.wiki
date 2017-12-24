@@ -14,7 +14,7 @@ __Step 1__: Download install.sh to jetson and run it. Type:
 
 (this may take a few hours)
 
-__Step 2__: once complete you can now download the latest code, compile and run it. Restart the terminal then type:
+__Step 2__: Once completed you can now download the latest code, compile and run it. Restart the terminal then type:
 
 	nurdall
 

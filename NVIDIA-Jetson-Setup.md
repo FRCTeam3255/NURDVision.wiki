@@ -52,3 +52,5 @@ It should say flash succesfull.
 ~~You may be asked to enter an ip address. On the jetson type: `ifconfig` then type result inte addr: (example 192.168.0.0) into the prompt on your LINUX computer. Click continue.~~
 
 _Jetson intial setup complete!_
+
+**For steps on installing NURDVision see: [NURDVision Jetson Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)**

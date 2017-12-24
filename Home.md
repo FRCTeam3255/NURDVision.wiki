@@ -18,8 +18,6 @@ By using the [WPI CameraServer Library](https://github.com/wpilibsuite/cscore), 
 
 ***
 
-**NOTE:** This is the runnable program and setup of NURDVision, to see a simple implementation example on an FRC Robot visit:
-
-[NURDVisionRobot GitHub](https://github.com/FRCTeam3255/NURDVisionRobot)
+**NOTE:** This is the runnable program and setup of NURDVision, to see a simple implementation example on an FRC Robot visit: [NURDVisionRobot GitHub](https://github.com/FRCTeam3255/NURDVisionRobot)
 
 Major resource used - [SMblyRequired](https://github.com/SMblyRequired/Computer-Vision-2017)

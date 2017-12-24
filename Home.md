@@ -1,7 +1,7 @@
 # NURDVision
 [Jetson Setup](https://github.com/FRCTeam3255/NURDVision/wiki/NVIDIA-Jetson-Setup) | 
 [Jetson Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson) | 
-PC Installation | 
+[PC Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-PC) | 
 Notes and Info | 
 [FRC Robot Implementation](https://github.com/FRCTeam3255/NURDVisionRobot)
 

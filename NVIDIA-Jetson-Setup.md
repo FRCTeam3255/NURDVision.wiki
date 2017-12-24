@@ -8,7 +8,7 @@
 - External monitor
 - Ethernet access to same network as your UBUNTU PC
 - Mouse and keyboard with a USB hub
-- Webcam(works best with an LED ring)
+- Webcam (works best with an LED light ring)
 - Provided 12v power supply
 
 ### Jetson initial setup and flashing:

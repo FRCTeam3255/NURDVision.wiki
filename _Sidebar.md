@@ -9,10 +9,10 @@
 
 **[Additional Notes and Info](https://github.com/FRCTeam3255/NURDVision/wiki/Notes-and-Info)**
 
-<a href="https://github.com/FRCTeam3255/NURDVisionRobot" target="_blank">**FRC Robot Implementation**</a>
+**[FRC Robot Implementation](https://github.com/FRCTeam3255/NURDVisionRobot)**
 
 
 ### Program Authors:
 **Mike Smith** - Student
 
-<a href="https://github.com/TaylerUva" target="_blank">**Tayler Uva** - Mentor</a>
+[**Tayler Uva** - Mentor](https://github.com/TaylerUva)

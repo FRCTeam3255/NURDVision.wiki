@@ -21,25 +21,25 @@ __Step 6__: Download flashJetson.run Type (and then click enter, password: ubunt
 	
 	mkdir jetsonInstall; cd jetsonInstall; wget https://github.com/FRCTeam3255/NURDVision/raw/master/flashJetson.run; bash ./flashJetson.run
 	
-![s6](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-6.png)
+![s6](flashJetsonSteps/Step-6.png)
 
 __Step 7__: Continue through the user intuitive flashing process (this may take a few hours) selecting Jetson Tk1 where available (Detailed steps below).
 
-![s7](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-7.png)
-![s8](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-8.png)
-![s9](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-9.png)
-![s10](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-10.png)
+![s7](flashJetsonSteps/Step-7.png)
+![s8](flashJetsonSteps/Step-8.png)
+![s9](flashJetsonSteps/Step-9.png)
+![s10](flashJetsonSteps/Step-10.png)
 
 > _**DO NOT INSTALL OPENCV OR ANY SAMPLES AT THIS POINT**_. 
 
-![s11](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-11.png)
-![s12](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-12.png)
+![s11](flashJetsonSteps/Step-11.png)
+![s12](flashJetsonSteps/Step-12.png)
 (This may take a while)
-![s13](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-13.png)
-![s14](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-14.png)
-![s15](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-15.png)
-![s16](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-16.png)
-![s17](https://github.com/FRCTeam3255/NURDVision/blob/master/flashJetsonSteps/Step-17.png)
+![s13](flashJetsonSteps/Step-13.png)
+![s14](flashJetsonSteps/Step-14.png)
+![s15](flashJetsonSteps/Step-15.png)
+![s16](flashJetsonSteps/Step-16.png)
+![s17](flashJetsonSteps/Step-17.png)
 
 It should say flash succesfull.
 

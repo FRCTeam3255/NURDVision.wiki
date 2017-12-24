@@ -5,7 +5,7 @@
 
 **[Jetson Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)**
  
-**[PC Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-PC)**
+**[Linux PC Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-PC)**
 
 **[Additional Notes and Info](https://github.com/FRCTeam3255/NURDVision/wiki/Notes-and-Info)**
 

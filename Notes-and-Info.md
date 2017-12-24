@@ -3,6 +3,8 @@
 For any questions contact Mike at the SuperNURDs by leaving an issue report on our GitHub.
 
 ### Important notes:
+- You can modify how the program runs (i.e. teamNumber, streamResolution, Target Filters, etc.) by editing the config.h file.
+
 - The Jetson TK1 requires **ARM-HF** libraries, therefore those are the libraries installed with the install script. For 64-bit Linux machines the install-pc script is to be used instead.
 
 - We found that NetworkTables of an FRC Robot are hosted on the ip: 10.te.am.43 port 1735

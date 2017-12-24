@@ -5,7 +5,9 @@ PC Installation |
 Notes and Info | 
 [FRC Robot Implementation](https://github.com/FRCTeam3255/NURDVisionRobot)
 
-## SuperNURDs implementation of vision co-processing on the Jetson TK1
+## SuperNURDs implementation of vision co-processing
+
+**This code was primarily developed for use on a [NVIDIA Jetson TK1](http://www.nvidia.com/object/tegra-k1-processor.html) connected to a [FIRST Robotics Competition](https://www.firstinspires.org/robotics/frc) Robot.**
 
 Using the [OpenCV Libraries](https://github.com/opencv/opencv), NURDVision takes the stream of a camera and filters the image to display two targets match the parameters set in the user config file. Bounding boxes are then drawn over the image enabling the program to track and process the targets' position, angle, and amount of offset from center.
 

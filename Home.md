@@ -1,5 +1,5 @@
 # NURDVision
-Jetson Setup | 
+[Jetson Setup](https://github.com/FRCTeam3255/NURDVision/wiki/NVIDIA-Jetson-Setup) | 
 Jetson Installation | 
 PC Installation | 
 Notes and Info | 

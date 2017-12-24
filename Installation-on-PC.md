@@ -1,4 +1,4 @@
-**Note:** This tutorial and the install-pc script is written for **64-bit LINUX** devices but has only been tested on [Ubuntu](https://www.ubuntu.com) specifically. For ARMHF based machines like the Jetson see: [Jetson Install](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)
+**Note:** This tutorial and the install-pc script is written for **64-bit LINUX** devices but has only been tested on [Ubuntu](https://www.ubuntu.com) specifically. For ARM-HF based machines like the Jetson see: [Jetson Install](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)
 
 Use these steps if you would like to develop and test on a Linux PC rather than just the Jetson itself.
 

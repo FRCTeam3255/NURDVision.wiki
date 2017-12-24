@@ -3,7 +3,7 @@
 
 **Access to the internet is required - make sure the Jetson is connected to the internet via ethernet**
 
-A PC is no longer needed as this work is done on the Jetson itself.
+A separate PC is no longer required at this point as this work is done on the Jetson itself.
 Alterantively this can be done via ssh (password ubuntu) by typing:
 	
 	ssh ubuntu@tegra-ubuntu.local

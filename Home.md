@@ -13,7 +13,7 @@ Using the [OpenCV Libraries](https://github.com/opencv/opencv), NURDVision takes
 
 NURDVision uses [WPI Utility](https://github.com/wpilibsuite/wpiutil) and the [WPI NetworkTables Protocol](https://github.com/wpilibsuite/ntcore) to make found targets' position, angle, and offset viewable over a network in the form of a NetworkTable that can be read by any device using the NetworkTable protocol.
 
-By using the [WPI CameraServer Library](https://github.com/wpilibsuite/cscore), either the processed or raw camera image streams (only one is viewable at a time and can be toggled) can be view over the network by connecting to 
+By using the [WPI CameraServer Library](https://github.com/wpilibsuite/cscore), either the processed or raw camera image streams (only one is viewable at a time and can be toggled) can be viewed over the network by connecting to 
 `http://deviceIP:portNumber/stream.mjpg`. The `portNumber` is defined in the config file and defaults to `1180`
 
 ***

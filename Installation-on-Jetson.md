@@ -1,5 +1,5 @@
 **Note:** This tutorial and the install script is written for _**ARMHF**_ co-processors but has only been tested on the
-[_**Jetson TK1**_](http://www.nvidia.com/object/tegra-k1-processor.html).
+[_**Jetson TK1**_](http://www.nvidia.com/object/tegra-k1-processor.html). For non-ARMHF Linux based machines see: [PC Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-PC)
 
 **Access to the internet is required - make sure the Jetson is connected to the internet via ethernet**
 

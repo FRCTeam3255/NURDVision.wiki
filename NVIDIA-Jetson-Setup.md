@@ -1,9 +1,8 @@
-## How to set up the NVIDIA Jetson
-
 **Note:** These steps may be the same for other Jetson models but were written specifically for a 
 [_**Jetson TK1**_](http://www.nvidia.com/object/tegra-k1-processor.html).
 
-What you will need: a Jetson, the provided Micro USB cable, a PC running UBUNTU 64 bit, a monitor or TV, ethernet access to same network as your UBUNTU PC, a mouse and keyboard with a USB hub, a webcam(works best with an LED ring), and the provided 12v power supply
+### What you will need:
+A Jetson, the provided Micro USB cable, a PC running UBUNTU 64 bit, a monitor or TV, ethernet access to same network as your UBUNTU PC, a mouse and keyboard with a USB hub, a webcam(works best with an LED ring), and the provided 12v power supply
 
 ### Jetson initial setup and flashing:
 

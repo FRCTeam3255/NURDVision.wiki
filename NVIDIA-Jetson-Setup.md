@@ -5,9 +5,7 @@
 - A NVIDIA Jetson (the TK1 model was used for this tutorial)
 - Micro USB cable
 - PC running UBUNTU 64 bit
-- External monitor
 - Ethernet access to same network as your UBUNTU PC
-- Mouse and keyboard with a USB hub
 - Webcam (works best with an LED light ring)
 - Provided 12v power supply
 
@@ -15,7 +13,7 @@
 
 __Step 1__: Plug micro usb cable into the jetson (small side into the port next to audio jacks, and the large side into your PC running UBUNTU).
 
-__Step 2__: Plug in TV, webcam, ethernet and Mouse/Keyboard to jetson
+__Step 2__: Plug in ethernet to the jetson
 
 __Step 3__: Turn jetson into recovery mode by holding down the recovery button and pressing restart (if the jetson is on already) or power off (if the jetson is off)
 

@@ -5,7 +5,8 @@
 - A NVIDIA Jetson (the TK1 model was used for this tutorial)
 - Micro USB cable
 - PC running UBUNTU 64 bit
-- Ethernet access to same network as your UBUNTU PC
+- Router on the same network as you UBUNTU PC
+- 2 Ethernet cables
 - Webcam (works best with an LED light ring)
 - Provided 12v power supply
 
@@ -13,7 +14,7 @@
 
 __Step 1__: Plug micro usb cable into the jetson (small side into the port next to audio jacks, and the large side into your PC running UBUNTU).
 
-__Step 2__: Plug in ethernet to the jetson
+__Step 2__: Plug in the Jetson into your router via ethernet. Make sure your UBUNTU PC is connected to the same network (via ethernet or wifi) and the network is connected to the internet
 
 __Step 3__: Turn jetson into recovery mode by holding down the recovery button and pressing restart (if the jetson is on already) or power off (if the jetson is off)
 
@@ -23,7 +24,7 @@ __Step 5__: Type lsusb into the ubuntu PC's console and check to make sure that 
 
 __Step 6__: Download flashJetson.run Type (and then click enter, password: ubuntu): 
 	
-	mkdir jetsonInstall; cd jetsonInstall; wget https://github.com/FRCTeam3255/NURDVision/raw/master/flashJetson.run; bash ./flashJetson.run
+	mkdir jetsonInstall; cd jetsonInstall; wget https://github.com/FRCTeam3255/NURDVision/raw/master/flashJetson.run; sudo bash ./flashJetson.run
 	
 ![s6](flashJetsonSteps/Step-6.png)
 
@@ -43,6 +44,7 @@ __Step 7__: Continue through the user intuitive flashing process (this may take 
 ![s14](flashJetsonSteps/Step-14.png)
 ![s15](flashJetsonSteps/Step-15.png)
 ![s16](flashJetsonSteps/Step-16.png)
+(Determining IP may take a while as it is downloading and installing software on the Jetson)
 ![s17](flashJetsonSteps/Step-17.png)
 
 It should say flash succesfull.

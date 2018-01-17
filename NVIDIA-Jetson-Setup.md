@@ -5,8 +5,8 @@
 - A NVIDIA Jetson (the TK1 model was used for this tutorial)
 - Micro USB cable
 - PC running UBUNTU 64 bit
-- Router on the same network as you UBUNTU PC
-- 2 Ethernet cables
+- Router/switch on the same network as you UBUNTU PC
+- 1 Ethernet cable
 - Webcam (works best with an LED light ring)
 - Provided 12v power supply
 
@@ -14,7 +14,7 @@
 
 __Step 1__: Plug micro usb cable into the jetson (small side into the port next to audio jacks, and the large side into your PC running UBUNTU).
 
-__Step 2__: Plug in the Jetson into your router via ethernet. Make sure your UBUNTU PC is connected to the same network (via ethernet or wifi) and the network is connected to the internet
+__Step 2__: Plug in the Jetson into your router/switch via ethernet. Make sure your UBUNTU PC is connected to the same network (via ethernet or wifi) and the network is connected to the INTERNET
 
 __Step 3__: Turn jetson into recovery mode by holding down the recovery button and pressing restart (if the jetson is on already) or power off (if the jetson is off)
 
@@ -49,7 +49,11 @@ __Step 7__: Continue through the user intuitive flashing process (this may take 
 
 It should say flash succesfull.
 
-~~You may be asked to enter an ip address. On the jetson type: `ifconfig` then type result inte addr: (example 192.168.0.0) into the prompt on your LINUX computer. Click continue.~~
+Note: If issues occur check that the jetson is connected to the same router as your computer and it is able to access the internet, then reboot your computer and try again.
+
+You can now connect to the jetson via SSH from your UBUNTU PC (or Unix based OS) in the command line type:
+
+`ssh ubuntu@tegra-ubuntu.local` **OR** `ssh ubuntu@tegra-ubuntu`
 
 _Jetson intial setup complete!_
 

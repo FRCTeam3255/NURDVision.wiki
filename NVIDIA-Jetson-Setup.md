@@ -51,10 +51,6 @@ It should say flash succesfull.
 
 Note: If issues occur check that the jetson is connected to the same router as your computer and it is able to access the internet, then reboot your computer and try again.
 
-You can now connect to the jetson via SSH from your UBUNTU PC (or Unix based OS) in the command line type:
-
-`ssh ubuntu@tegra-ubuntu.local` **OR** `ssh ubuntu@tegra-ubuntu`
-
 _Jetson intial setup complete!_
 
 **For steps on installing NURDVision see: [NURDVision Jetson Installation](https://github.com/FRCTeam3255/NURDVision/wiki/Installation-on-Jetson)**

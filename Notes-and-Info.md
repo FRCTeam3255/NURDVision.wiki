@@ -7,7 +7,7 @@ For any questions contact Mike at the SuperNURDs by leaving an issue report on o
 
 - We found that NetworkTables of an FRC Robot are hosted on the ip: 10.te.am.43 port 1735
 
-- To disabled auto exposure on **Microsoft Live Cam** on a Linux device, run this command (included in runscript.sh) which sets exposures as dark as possible: `v4l2-ctl -c exposure_auto=0 -c exposure_absolute=01` 
+- To disabled auto exposure on **Microsoft Live Cam** on a Linux device, run this command (included in runscript.sh) which sets exposures as dark as possible: `v4l2-ctl -c exposure_auto=01 -c exposure_absolute=01` 
 
 ### Configuration Details:
 - You can modify how the program runs (i.e. teamNumber, streamResolution, Target Filters, etc.) by editing the config.h file.
@@ -34,9 +34,12 @@ Our install script adds a custom .bash_aliases file allowing you to use the cust
 	nurdget 		downloads latest NURDVision from github
 	nurdcompile		compliles NURDVision as runNURDVision
 	nurdrun			runs runNURDVision
-	nurdrun	-debug		runs runNURDVision with viewer
+	nurdrun	-debug		runs runNURDVision with viewer (only works on PC)
 	nurdrun	-local		runs runNURDVision with localhost set as IP for NetworkTables for debugging locally
 		
+	nurdshow		shows console for NURDVision
+					when in console type "ctrl-a" then "d" to close console without quitting or "ctrl-q" to quit
+
 	nurdall			runs nurdget, nurdcompile, and nurdrun -debug;
 
 These commands can be run individually if needed (i.e. only nurdget and nurdall require an internet connection)

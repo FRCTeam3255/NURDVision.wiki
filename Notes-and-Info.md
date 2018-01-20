@@ -38,7 +38,7 @@ Our install script adds a custom .bash_aliases file allowing you to use the cust
 	nurdrun	-local		runs runNURDVision with localhost set as IP for NetworkTables for debugging locally
 		
 	nurdshow		shows console for NURDVision
-					when in console type "ctrl-a" then "d" to close console without quitting or "ctrl-q" to quit
+				when in console type "ctrl-a" then "d" to close console without quitting or "ctrl-q" to quit
 
 	nurdall			runs nurdget, nurdcompile, and nurdrun -debug;
 

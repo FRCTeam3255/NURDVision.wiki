@@ -16,7 +16,7 @@ __Step 1__: Plug micro usb cable into the jetson (small side into the port next 
 
 __Step 2__: Plug in the Jetson into your router/switch via ethernet. Make sure your UBUNTU PC is connected to the same network (via ethernet or wifi) and the network is connected to the INTERNET
 
-__Step 3__: Turn jetson into recovery mode by holding down the recovery button and pressing restart (if the jetson is on already) or power off (if the jetson is off)
+__Step 3__: Turn jetson into recovery mode by holding down the recovery button and pressing reset (if the jetson is on already) or power off (if the jetson is off)
 
 __Step 4__: Open up console (terminal) on your LINUX computer
 
